@@ -9,3 +9,5 @@ Welcome to the LinksPlatform wiki!
 4. [Task Numbers, операции над числами](https://github.com/Konard/LinksPlatform/wiki/Task-Numbers,-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8-%D0%BD%D0%B0%D0%B4-%D1%87%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D0%B8)
 
 5. [To Do](https://github.com/Konard/LinksPlatform/wiki/ToDo)
+
+6. [URLs](https://github.com/Konard/LinksPlatform/wiki/URLs)
