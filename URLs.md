@@ -5,3 +5,4 @@
 4. Что-то [про триплеты в RDF](http://metadata.posterous.com/practice-with-rdf-triples) (красиво иллюстрированная статья)
 5. Большой список [программ для работы с онтологиями](http://techwiki.openstructs.org/index.php/Ontology_Tools) (сохранил к себе на жесткий диск)
 6. Примеры изображения графов - [визуализация RDF](http://architects.dzone.com/articles/visualizing-rdf-schema)
+7. красивая схема: [http://richard.cyganiak.de/2007/10/lod/imagemap.html](http://richard.cyganiak.de/2007/10/lod/imagemap.html) (со страницы [http://richard.cyganiak.de/2007/10/lod/]("The Linking Open Data cloud diagram"))
