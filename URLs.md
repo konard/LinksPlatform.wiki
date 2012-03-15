@@ -2,4 +2,5 @@
 2. Подробнее, техническое описание смотри на Википедии: 
 [АВЛ-дерево](http://ru.wikipedia.org/wiki/%D0%90%D0%92%D0%9B-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE)
 3. Статья про то, [что такое Semantic Web с точки зрения компании Altova](http://www.altova.com/semantic_web.html) (компании, создающей разные программы для работы с XML/RDF/ и т.д.)
-4. Что-то [про триплеты в RDF](http://metadata.posterous.com/practice-with-rdf-triples)
+4. Что-то [про триплеты в RDF](http://metadata.posterous.com/practice-with-rdf-triples) (красиво иллюстрированная статья)
+5. Большой список [программ для работы с онтологиями](http://techwiki.openstructs.org/index.php/Ontology_Tools)
