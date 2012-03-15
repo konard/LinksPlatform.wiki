@@ -4,3 +4,4 @@
 3. Статья про то, [что такое Semantic Web с точки зрения компании Altova](http://www.altova.com/semantic_web.html) (компании, создающей разные программы для работы с XML/RDF/ и т.д.)
 4. Что-то [про триплеты в RDF](http://metadata.posterous.com/practice-with-rdf-triples) (красиво иллюстрированная статья)
 5. Большой список [программ для работы с онтологиями](http://techwiki.openstructs.org/index.php/Ontology_Tools) (сохранил к себе на жесткий диск)
+6. Примеры изображения графов - [визуализация RDF](http://architects.dzone.com/articles/visualizing-rdf-schema)
