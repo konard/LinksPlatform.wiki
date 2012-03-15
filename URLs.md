@@ -7,3 +7,4 @@
 6. Большой список [программ для работы с онтологиями](http://techwiki.openstructs.org/index.php/Ontology_Tools) (сохранил к себе на жесткий диск)
 7. Примеры изображения графов - [визуализация RDF](http://architects.dzone.com/articles/visualizing-rdf-schema)
 8. красивая схема: [http://richard.cyganiak.de/2007/10/lod/imagemap.html](http://richard.cyganiak.de/2007/10/lod/imagemap.html) (со страницы [http://richard.cyganiak.de/2007/10/lod/]("The Linking Open Data cloud diagram"))
+9. Пошаговая демонстрация работы различных [деревьев](http://people.ksp.sk/~kuko/bak/).
