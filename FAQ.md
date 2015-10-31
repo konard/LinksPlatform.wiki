@@ -2,7 +2,7 @@ Where is [FAQ](https://en.wikipedia.org/wiki/FAQ)?
  * It is finally here!
 
 What is it?
- * This a research project that aims to improve efficiency of computer systems both inside and outside. This is done using simplification, encouraging openness, increasing availability to people (via speeding up undestaning of the systems), reduction of resources required for storage and processing of information.
+ * This a research project that aims to improve efficiency of [computer systems](https://en.wikipedia.org/wiki/Computer) both inside and outside. This is done using simplification, encouraging openness, increasing availability to people (via speeding up undestaning of systems), reduction of resources required for storage and processing of information.
 
 What does the name Links Platform mean?
  * This does mean that Links Platform is a [platform](https://en.wikipedia.org/wiki/Computing_platform) that is based on concept of link.
