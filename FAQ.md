@@ -4,6 +4,12 @@ Where is [FAQ](https://en.wikipedia.org/wiki/FAQ)?
 What is it?
  * This a research project that aims to improve efficiency of computer systems both inside and outside. This is done using simplification, encouraging openness, increasing availability to people (via speeding up undestaning of the systems), reduction of resources required for storage and processing of information.
 
+What does the name Links Platform mean?
+ * This does mean that Links Platform is a [platform](https://en.wikipedia.org/wiki/Computing_platform) that is based on concept of link.
+
+What does the Link mean?
+ * Link is simpliest and yet meaningful object. Links Platform currently supports two types of Link. The double (pair) link is an object with source and target properties (attributes), so there is a starting poing (source) and ending point (target), and also direction from source to target. The triple (tuple) link is an object with source, linker and target properties. It is similar to double (pair) link, because it has source, target and direction, but there is an additional property (attribute) - linker, which answers a question "How source and target are connected?". Linker can be interpreted as verb, action, type, transition, algorithm or virtually anything that can describe the connection. It is also possible to have a linking sequence as a link (not limited to 2 or 3 elements) like the List in Lisp. Still it is possible to store sequences using double and triple links, therefore it is not required to implement variable length links.
+
 How can I use it?
  * For now only your imagination is a limit.
 
