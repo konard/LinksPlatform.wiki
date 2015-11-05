@@ -14,6 +14,10 @@ What does the Link mean?
 How can I use it?
  * For now only your imagination is a limit.
 
+Where are examples?
+ * https://github.com/Konard/LinksPlatform/blob/master/Platform/Platform.Data.Kernel/README (portable Kernel example) 
+ * https://github.com/Konard/LinksPlatform/releases/tag/0.0.3 (Server and Terminal example for Windows and Mono)
+
 Where is the [API](https://en.wikipedia.org/wiki/Application_programming_interface) description?
  * [API](https://en.wikipedia.org/wiki/Application_programming_interface) description is under going progress.
 
