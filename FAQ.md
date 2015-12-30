@@ -1,3 +1,5 @@
+([русская версия](https://github.com/Konard/LinksPlatform/wiki/%D0%A7%D0%90%D0%92%D0%9E))
+
 Where is [FAQ](https://en.wikipedia.org/wiki/FAQ)?
  * It is finally here!
 
