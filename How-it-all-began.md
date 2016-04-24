@@ -1,6 +1,6 @@
 ([русская версия](https://github.com/Konard/LinksPlatform/wiki/%D0%9E-%D1%82%D0%BE%D0%BC,-%D0%BA%D0%B0%D0%BA-%D0%B2%D1%81%D1%91-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D1%81%D1%8C))
 
-What was at first?
+Designation of emptiness, how it looks like? Is it darkness? Is it when there is no lights, no photons (light carriers)? Or is it something, that fully reflects the light? Blank white piece of paper? Somewhere, where there is, a place for a new beginning? Is not it that the emptiness is a property of the space? Is space something that you can fill with something?
 
 [![blackspace, whitespace](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png)
 [![blackspace, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png "blackspace, black dot")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png)
