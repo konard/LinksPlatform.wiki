@@ -3,8 +3,17 @@
 Designation of emptiness, how it looks like? Is it darkness? Is it when there is no lights, no photons (light carriers)? Or is it something, that fully reflects the light? Blank white piece of paper? Somewhere, where there is, a place for a new beginning? Is not it that the emptiness is a property of the space? Is space something that you can fill with something?
 
 [![blackspace, whitespace](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png)
+
+What can be the minimal size of a picture, form, graphic? Can it be a point? Is that the simpliest form? But is there size of a point? Colour? Mass? Coordinates? Time of existence?
+
 [![blackspace, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png "blackspace, black dot")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png)
+
+What if to repeat? Make a copy? A duplicate? Make two from one? Can it be like that? Inversion? Reflection? Sum?
+
 [![white dot, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/3.png "white dot, black dot")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/3.png)
+
+What if we imagine a movement? Will it need a time? What would be the shortest way? What will happen if to make that way fixed? Remember the track? How two points becoming a line? Dash? Facet? Splitter? Unit?
+
 [![two white dots, black vertical line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png "two white dots, black vertical line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png)
 [![white vertical line, black circle](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png "white vertical line, black circle")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png)
 [![white circle, black horizontal line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png "white circle, black horizontal line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png)
