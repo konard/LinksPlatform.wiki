@@ -15,6 +15,9 @@ What if to repeat? Make a copy? A duplicate? Make two from one? Can it be like t
 What if we imagine a movement? Will it need a time? What would be the shortest way? What will happen if to make that way fixed? Remember the track? How two points becoming a line? Dash? Facet? Splitter? Unit?
 
 [![two white dots, black vertical line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png "two white dots, black vertical line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png)
+
+Can the movement be enclosed? Can it be a circle? Can the time be enclosed? Or just a spiral left afterwards? But what if to enclosed the limit? Create limitation, separation? Will it become an enclosed region? Completely separated from everything else? But what is it everything else? What can be separated? In what direction? Nothing or everything? Emptiness or fullness? Beginning or the end? Or maybe it is one and zero? Duality? Opposition? What will happen to the circle if it does not have a size? Will a circle be a point? Point formed from the other points?
+
 [![white vertical line, black circle](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png "white vertical line, black circle")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png)
 [![white circle, black horizontal line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png "white circle, black horizontal line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png)
 [![white horizontal line, black horizontal arrow](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png "white horizontal line, black horizontal arrow")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png)
