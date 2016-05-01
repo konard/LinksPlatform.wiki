@@ -20,7 +20,7 @@ Can the movement be enclosed? Can it be a circle? Can the time be enclosed? Or j
 
 [![white vertical line, black circle](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png "white vertical line, black circle")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png)
 
-How can facet, dash and line be used elsewhere? 
+How else can the facet, dash and line be used? What if it can connect something, maybe we need to turn it around? Why if something is perpendicular to the vertical, it should be horizontal? Horizont? Would it invert a meaning? What is a meaning? What a meaning is composed of? Does the elementary unit of the meaning exist?
 
 [![white circle, black horizontal line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png "white circle, black horizontal line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/6.png)
 [![white horizontal line, black horizontal arrow](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png "white horizontal line, black horizontal arrow")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png)
