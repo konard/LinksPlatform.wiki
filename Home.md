@@ -2,7 +2,7 @@ Welcome to the LinksPlatform wiki!
 
 All available pages are at right side of this page.
 
-= Building under Linux =
+= Building under Linux
 
 To build this project under linux you'll need a .Net Core. It is available at https://www.microsoft.com/net/core. Installation instructions are there as well
 
