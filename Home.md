@@ -19,6 +19,7 @@ When all dependencies are restored, cd to Platform.Tests and run
 
 there.
 
+# Quick links
 
 [FAQ](https://github.com/Konard/LinksPlatform/wiki/FAQ)
 
