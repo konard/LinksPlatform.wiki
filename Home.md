@@ -13,7 +13,7 @@ After you install it, do
 
 at the project's `Platform` directory.
 
-When all dependencies are restored, cd to `Platform\Platform.Tests` and run 
+When all dependencies are restored, `cd` to `Platform\Platform.Tests` and run 
 
     dotnet test
 
