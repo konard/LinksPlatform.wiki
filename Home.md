@@ -1,4 +1,4 @@
-[Documentation](https://konard.github.io/LinksPlatform/)
+[Documentation | Документация](https://konard.github.io/LinksPlatform/)
 
 [FAQ](https://github.com/Konard/LinksPlatform/wiki/FAQ)
 
