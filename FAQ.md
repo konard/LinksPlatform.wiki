@@ -21,7 +21,7 @@ Where are the examples?
  * https://github.com/Konard/LinksPlatform/releases/tag/0.0.3 (Server and Terminal example for Windows and Mono)
 
 Where is the [API](https://en.wikipedia.org/wiki/Application_programming_interface) description?
- * [ILin interface](http://konard.github.io/LinksPlatform/api/Platform.Data.Core.Doublets.ILinks-1.html)
+ * [ILinks interface](http://konard.github.io/LinksPlatform/api/Platform.Data.Core.Doublets.ILinks-1.html)
 
 How much memory [Links](https://github.com/Konard/LinksPlatform) uses?
  * It is 64-[bit](https://en.wikipedia.org/wiki/Bit) era nowadays, so [Links](https://github.com/Konard/LinksPlatform) uses 8 [bytes](https://en.wikipedia.org/wiki/Byte) (64-[bit](https://en.wikipedia.org/wiki/Bit)) per [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)). [Triple](https://en.wikipedia.org/wiki/Triplet) ([tuple](https://en.wikipedia.org/wiki/Tuple)) link uses 16 [references](https://en.wikipedia.org/wiki/Reference_(computer_science)) with [index](https://en.wikipedia.org/wiki/Database_index) (128 [bytes](https://en.wikipedia.org/wiki/Byte)). [Double](https://en.wikipedia.org/wiki/Double) ([pair](https://en.wikipedia.org/wiki/Pair)) link uses 8 [references](https://en.wikipedia.org/wiki/Reference_(computer_science)) with [index](https://en.wikipedia.org/wiki/Database_index) (64 [bytes](https://en.wikipedia.org/wiki/Byte)). You can see [the table](https://docs.google.com/spreadsheets/d/1E8FJnV6W2fVa7X6rfHvQEXxpTT5S92vQUuixjKmwyOs) for relation between number of links and number of [bytes](https://en.wikipedia.org/wiki/Byte) required to [store](https://en.wikipedia.org/wiki/Storage_(memory)) these links.
