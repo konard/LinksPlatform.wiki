@@ -26,8 +26,7 @@ How else can the border, dash and line be used? What if it can connect something
 
 Let's say "to connect", what else can it mean? What if except "to connect, to link" there a meaning of direction "from the beginning to the end"? From the ancestor to the descendant? From the whole to the part?
 
-[![white horizontal line, black horizontal arrow]
-(https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png "white horizontal line, black horizontal arrow")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png)
+[![white horizontal line, black horizontal arrow](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png "white horizontal line, black horizontal arrow")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/7.png)
 
 One step backwards. Let us take a concrete region again, that is the same as a enclosed to a circle line, what else it can represent by itself? An object? But what is a meaning of it? The fact that it has a border that splits internal and external, isn't it? Let us assume a link, an arrow or a line connects two objects, what it looks like?
 
