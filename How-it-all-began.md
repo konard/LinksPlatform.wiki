@@ -2,7 +2,7 @@
 
 Designation of emptiness, how it looks like? Is it darkness? Is it when there is no light, no photons (light carriers)? Or is it something, that fully reflects the light? A blank white piece of paper? A blank [blackboard](https://en.wikipedia.org/wiki/Blackboard)? Somewhere, where there is a place for a new beginning? Is emptiness one of characteristics of the space? Is space something that can be filled with something?
 
-[![blackspace, whitespace](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontentc.om/LinksPlatform/Documentation/master/doc/Intro/1.png)
+[![blackspace, whitespace](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png)
 
 What can be the minimal size of a picture, image, graphic? Can it be a point? Is that the simpliest form? But is there size of a point? Color? Mass? Coordinates? Time of existence?
 
