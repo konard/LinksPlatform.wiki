@@ -2,23 +2,23 @@
 
 Designation of emptiness, how it looks like? Is it darkness? Is it when there is no light, no photons (light carriers)? Or is it something, that fully reflects the light? A blank white piece of paper? A blank [blackboard](https://en.wikipedia.org/wiki/Blackboard)? Somewhere, where there is a place for a new beginning? Is emptiness one of characteristics of the space? Is space something that can be filled with something?
 
-[![blackspace, whitespace](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontentc.om/Konard/LinksPlatform/master/doc/Intro/1.png)
+[![blackspace, whitespace](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontentc.om/LinksPlatform/Documentation/master/doc/Intro/1.png)
 
 What can be the minimal size of a picture, image, graphic? Can it be a point? Is that the simpliest form? But is there size of a point? Color? Mass? Coordinates? Time of existence?
 
-[![blackspace, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png "blackspace, black dot")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png)
+[![blackspace, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/2.png "blackspace, black dot")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/2.png)
 
 What if to repeat? Make a copy? A duplicate? Make two from one? Can it be like that? Inversion? Reflection? Sum?
 
-[![white dot, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/3.png "white dot, black dot")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/3.png)
+[![white dot, black dot](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/3.png "white dot, black dot")](https://raw.githubusercontent.com/LinksPlatform/Documenation/master/doc/Intro/3.png)
 
 What if we imagine a movement? Do we require the time? What would be the shortest way? What will happen if that way is fixed? To remember the track? How two points becoming a line? A dash? A border? A splitter? An unit?
 
-[![two white dots, black vertical line](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png "two white dots, black vertical line")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/4.png)
+[![two white dots, black vertical line](https://raw.githubusercontent.com/LinksPlatform/Documenation/master/doc/Intro/4.png "two white dots, black vertical line")](https://raw.githubusercontent.com/LinksPlatform/Documenation/master/doc/Intro/4.png)
 
 Can the movement be enclosed? Can it be a circle? Can the time be enclosed? Or just a spiral is left afterwards? But what if to enclosed the limit? Create limitation, separation? Will it become an enclosed region? Completely separated from everything else? But what is it everything else? What can be separated? In what direction? Nothing or everything? Emptiness or fullness? Beginning or the end? Or maybe it is one and zero? Duality? Opposition? What will happen to the circle if it does not have a size? Will the circle be a point? A point formed from the other points? How many points can be placed within one point?
 
-[![white vertical line, black circle](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png "white vertical line, black circle")](https://raw.githubusercontent.com/Konard/LinksPlatform/master/doc/Intro/5.png)
+[![white vertical line, black circle](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/5.png "white vertical line, black circle")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/5.png)
 
 How else can the border, dash and line be used? What if it can connect something, maybe we need to turn it around then? Why if something is perpendicular to the vertical, it should be horizontal? Horizont? Would it invert a meaning? What is a meaning? What a meaning is composed of? Does the elementary unit of the meaning exist?
 
