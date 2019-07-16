@@ -14,7 +14,7 @@ What does the Link mean?
 ![white regular & directed links with coloured 8 elements sequence structure, black typed link with coloured 8 elements sequence structure](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/12.png "white regular & directed links with coloured 8 elements sequence structure, black typed link with coloured 8 elements sequence structure")
 
 How can I use it?
- * For now only your imagination is a limit.
+ * At the moment LinksPlatform can be used as a knowledge storage system. It means that it can store any knowledge or data in a way what is convenient for any later computation using the data. In its abilities, it is similar to Turing Machine's tape, but instead of ones and zeros, it uses links as data units.
 
 Where are the examples?
  * https://github.com/Konard/LinksPlatform/blob/master/Platform/Platform.Data.Kernel/README.md (portable Kernel example) 
