@@ -19,7 +19,7 @@
 ## Where are the examples?
  * https://github.com/Konard/LinksPlatform/blob/master/Platform/Platform.Data.Kernel/README.md (portable Kernel example) 
  * https://github.com/Konard/LinksPlatform/releases/tag/0.0.3 (Server and Terminal example for Windows and Mono)
- * https://github.com/linksplatform/Crawler (Search engine, that stores pages in links storage)
+ * https://github.com/linksplatform/Crawler (Search engine with its own web crawler, that stores pages in links storage)
  * https://github.com/Konard/LinksPlatform/tree/master/Platform/Platform.Examples (Many small usage examples)
 
 ## Where is the [API](https://en.wikipedia.org/wiki/Application_programming_interface) description?
