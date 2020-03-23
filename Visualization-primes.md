@@ -3,5 +3,6 @@
 * http://linksplatform.github.io/link.html (double, non typed link, with no lines/edges)
 * http://linksplatform.github.io/triplet.html (triple, typed link, with no lines/edges)
 * http://linksplatform.github.io/itself.html (link-point, for which the identity, beginning & end are all the same thing)
+* http://linksplatform.github.io/circles-ring.html (link-sequence with multiple elements, click on the visualization to change the number of elements)
 * http://linksplatform.github.io/cytoscape-intermediate.html (encapsulation through intermediate node, tap and hold (to expand/collapse))
 * http://linksplatform.github.io/cytoscape-compound.html (encapsulation through compound node, tap and hold (to expand/collapse))
