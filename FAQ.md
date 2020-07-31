@@ -23,7 +23,8 @@
  * https://github.com/Konard/LinksPlatform/tree/master/Platform/Platform.Examples (Many small usage examples)
 
 ## Where is the [API](https://en.wikipedia.org/wiki/Application_programming_interface) description?
- * [ILinks interface](https://linksplatform.github.io/Data.Doublets/api/Platform.Data.Doublets.ILinks-1.html)
+*   Interface [ILinks\<TLink, TConstants\>](https://linksplatform.github.io/Data/csharp/api/Platform.Data.ILinks-2.html).
+*   Interface [ILinks\<TLink\>](https://linksplatform.github.io/Data.Doublets/csharp/api/Platform.Data.Doublets.ILinks-1.html).
 
 ## How much memory [Links](https://github.com/Konard/LinksPlatform) uses?
  * It is 64-[bit](https://en.wikipedia.org/wiki/Bit) era nowadays, so [Links](https://github.com/Konard/LinksPlatform) uses 8 [bytes](https://en.wikipedia.org/wiki/Byte) (64-[bit](https://en.wikipedia.org/wiki/Bit)) per [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)). [Triple](https://en.wikipedia.org/wiki/Triplet) ([tuple](https://en.wikipedia.org/wiki/Tuple)) link uses 16 [references](https://en.wikipedia.org/wiki/Reference_(computer_science)) with [index](https://en.wikipedia.org/wiki/Database_index) (128 [bytes](https://en.wikipedia.org/wiki/Byte)). [Double](https://en.wikipedia.org/wiki/Double) ([pair](https://en.wikipedia.org/wiki/Pair)) link uses 8 [references](https://en.wikipedia.org/wiki/Reference_(computer_science)) with [index](https://en.wikipedia.org/wiki/Database_index) (64 [bytes](https://en.wikipedia.org/wiki/Byte)). You can see [the table](https://docs.google.com/spreadsheets/d/1E8FJnV6W2fVa7X6rfHvQEXxpTT5S92vQUuixjKmwyOs) for relation between number of links and number of [bytes](https://en.wikipedia.org/wiki/Byte) required to [store](https://en.wikipedia.org/wiki/Storage_(memory)) these links.
