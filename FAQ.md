@@ -35,3 +35,4 @@
  * [YouTube Playlist](https://www.youtube.com/playlist?list=PLeYxH0Vd8lovBUZi9BPfYLN1SNSCBoXML) 
  * [VK Group](https://vk.com/linksplatform) 
  * Contact with [developer](https://vk.com/konard) via [VK](https://vk.com/).
+ * [Our official Discord server](https://discord.gg/eEXJyjWv5e)
