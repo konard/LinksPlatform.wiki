@@ -34,5 +34,5 @@
  * The project started as a development of an original idea by Simon Williams ([The Associative Model of Data](http://en.wikipedia.org/w/index.php?title=Associative_model_of_data&oldid=417122527)). And this idea has a detailed description in his [book](http://www.sentences.com/docs/other_docs/AMD.pdf). You can also explore his original implementation of a similar system (the [Sentences](http://www.sentences.com) database).
  * [YouTube Playlist](https://www.youtube.com/playlist?list=PLeYxH0Vd8lovBUZi9BPfYLN1SNSCBoXML) 
  * [VK Group](https://vk.com/linksplatform) 
- * Contact with [developer](https://vk.com/konard) via [VK](https://vk.com/).
+ * Contact with [developer](https://vk.com/konard) via [VK](https://vk.com/)
  * [Our official Discord server](https://discord.gg/eEXJyjWv5e)
