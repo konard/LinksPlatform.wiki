@@ -22,6 +22,10 @@
  * https://github.com/Konard/LinksPlatform/releases/tag/0.0.3 (Server and Terminal example for Windows and Mono)
  * https://github.com/linksplatform/Crawler (Search engine with its web crawler, that stores pages in links storage)
  * https://github.com/Konard/LinksPlatform/tree/master/Platform/Platform.Examples (Many small usage examples)
+ * [GraphQL server that uses Doublets as the database behind the universal API](https://github.com/linksplatform/Data.Doublets.GraphQL)
+ * [GitHub bot that uses Doublets as the dababase for file templates](https://github.com/linksplatform/Bot)
+ * [JSON to Doublets importer and Doublets to JSON exporter](https://github.com/linksplatform/Data.Doublets.Json)
+ * [XML to Doublets importer and Doublets to XML exporter](https://github.com/linksplatform/Data.Doublets.Xml)
 
 ## Where is the [API](https://en.wikipedia.org/wiki/Application_programming_interface) description?
 *   Interface [ILinks\<TLink, TConstants\>](https://linksplatform.github.io/Data/csharp/api/Platform.Data.ILinks-2.html).
