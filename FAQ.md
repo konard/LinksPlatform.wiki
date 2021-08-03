@@ -18,7 +18,8 @@
  * At the moment LinksPlatform can be used as a knowledge storage system. It means that it can store any knowledge or data in a way what is convenient for any later computation using the data. In its abilities, it is similar to Turing Machine's tape, but instead of ones and zeros, it uses links as data units.
 
 ## Where are the examples?
- * https://github.com/linksplatform/Data.Triplets.Kernel (portable Kernel example) 
+ * https://github.com/linksplatform/Examples.Doublets.CRUD.DotNet (basic C# CRUD example for Doublets)
+ * https://github.com/linksplatform/Data.Triplets.Kernel (portable Kernel example for Triplets) 
  * https://github.com/Konard/LinksPlatform/releases/tag/0.0.3 (Server and Terminal example for Windows and Mono)
  * https://github.com/linksplatform/Crawler (Search engine with its web crawler, that stores pages in links storage)
  * https://github.com/Konard/LinksPlatform/tree/master/Platform/Platform.Examples (Many small usage examples)
