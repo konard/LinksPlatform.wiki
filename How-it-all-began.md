@@ -1,12 +1,12 @@
 ([русская версия](https://github.com/Konard/LinksPlatform/wiki/%D0%9E-%D1%82%D0%BE%D0%BC,-%D0%BA%D0%B0%D0%BA-%D0%B2%D1%81%D1%91-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%BB%D0%BE%D1%81%D1%8C))
 
-Designation of emptiness, how it looks like? Is it darkness? Is it when there is no light, no photons (light carriers)? Or is it something, that fully reflects the light? A blank white piece of paper? A blank [blackboard](https://en.wikipedia.org/wiki/Blackboard)? Somewhere, where there is a place for a new beginning? Is emptiness one of characteristics of the space? Is space something that can be filled with something? Is there something here?
+Designation of emptiness, how it looks like? Is it darkness? Is it when there is no light, no photons (light carriers)? Or is it something, that fully reflects the light? A blank, white piece of paper? A blank [blackboard](https://en.wikipedia.org/wiki/Blackboard)? Somewhere, where there is a place for a new beginning? Is emptiness one of characteristics of the space? Is space something that can be filled with something? Is there something here?
 
-[![blackspace, whitespace](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png "blackspace, whitespace")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png)
+[![blackspace, whitespace](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png "black space, whitespace")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/1.png)
 
-What can be the minimal size of a picture, image, graphic? Can it be a point? Is that the simpliest form? But is there size of a point? Color? Mass? Coordinates? Time of existence?
+What can be the minimal size of a picture, image, graphic? Can it be a point? Is that the simplest form? But is there size of a point? Color? Mass? Coordinates? Time of existence?
 
-[![blackspace, black dot](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/2.png "blackspace, black dot")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/2.png)
+[![blackspace, black dot](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/2.png "black space, black dot")](https://raw.githubusercontent.com/LinksPlatform/Documentation/master/doc/Intro/2.png)
 
 What if to repeat? Make a copy? A duplicate? Make two from one? Can it be like that? Inversion? Reflection? Sum?
 
